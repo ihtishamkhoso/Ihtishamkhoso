@@ -8,7 +8,7 @@ I am a passionate **MERN Stack Developer** and web developer, dedicated to build
 - 🛠️ Love working on clean code, interactive UI/UX, and building creative web projects.
 
 ### 🛠️ Tech Stack & Skills:
-- **Frontend:** React.js, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3
+- **Frontend:** React.js, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3 Bootstrap
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB
 - **Tools & Version Control:** Git, GitHub, NVM, VS Code
